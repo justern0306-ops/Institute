@@ -1,0 +1,17 @@
+{
+  "name": "Institute",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "BallConfig": { "$path": "src/ReplicatedStorage/BallConfig.lua" }
+    },
+    "ServerScriptService": {
+      "BallServer": { "$path": "src/ServerScriptService/BallServer.server.lua" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "BallClient": { "$path": "src/StarterPlayerScripts/BallClient.client.lua" }
+      }
+    }
+  }
+}
